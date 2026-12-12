@@ -1,7 +1,7 @@
 # TDSModuleV2
 IEEE x AlChE Project Kit Collab
 
-The following code will allow a ESP32-C3 microcontroller to read data from a temperature and total-dissolved-solids proble and display the data on a liquid glass display.
+The following code will allow a ESP32-C3 microcontroller to read data from a temperature and total-dissolved-solids probe and display the data on a liquid glass display.
 
 Important to note:
 1. TDSModuleV2.ino is the main code that will run on Arduino IDE
